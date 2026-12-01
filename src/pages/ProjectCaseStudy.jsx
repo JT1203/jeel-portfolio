@@ -78,7 +78,7 @@ export function ProjectCaseStudy() {
           </p>
 
           {/* Meta Grid */}
-          <div className="mt-8 grid grid-cols-1 gap-4 border border-[#F5F6F0]/12 bg-[#10141C] p-5 sm:grid-cols-4">
+          <div className="mt-8 grid grid-cols-1 gap-4 border border-[#F5F6F0]/12 p-5 surface-milled sm:grid-cols-4">
             <div>
               <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                 Role
@@ -247,7 +247,7 @@ export function ProjectCaseStudy() {
 
           {/* Right Sidebar: Stack & External Links */}
           <aside className="col-span-12 lg:col-span-4">
-            <div className="sticky top-24 space-y-6 border border-[#F5F6F0]/12 bg-[#10141C] p-6 corner-chamfer">
+            <div className="sticky top-24 space-y-6 border border-[#F5F6F0]/12 p-6 surface-milled corner-chamfer">
               <div>
                 <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
                   Technologies Used

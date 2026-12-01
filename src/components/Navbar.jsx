@@ -7,6 +7,7 @@ import { PROFILE } from '../data/profile';
 const NAV_ITEMS = [
   { id: 'work', label: 'Work' },
   { id: 'expertise', label: 'Expertise' },
+  { id: 'journey', label: 'Journey' },
   { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },
 ];
@@ -102,7 +103,7 @@ export function Navbar({ onOpenCommand }) {
           aria-label="Jeel Talsaniya — Home"
         >
           <span>{PROFILE.monogram}</span>
-          <span className="font-mono-tech text-[11px] font-normal uppercase tracking-[0.14em] text-[#9CA4AD] transition-colors group-hover:text-[#C4F56D]">
+          <span className="font-mono-tech text-[10px] font-normal uppercase tracking-[0.08em] text-[#9CA4AD] transition-colors group-hover:text-[#C4F56D] sm:text-[11px] sm:tracking-[0.14em]">
             Jeel Talsaniya
           </span>
         </Link>
@@ -195,6 +196,19 @@ export function Navbar({ onOpenCommand }) {
                 </a>
               );
             })}
+            {onOpenCommand && (
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileOpen(false);
+                  onOpenCommand();
+                }}
+                className="mt-2 flex items-center justify-between border border-[#F5F6F0]/14 bg-[#0E121A] px-3 py-2.5 font-mono-tech text-xs uppercase tracking-[0.12em] text-[#C4F56D]"
+              >
+                <span>Quick Jump</span>
+                <span className="text-[10px]">⌘K</span>
+              </button>
+            )}
           </div>
         </nav>
       )}

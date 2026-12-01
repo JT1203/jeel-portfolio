@@ -13,6 +13,12 @@ function getDynamicBentoSpan(index, total) {
   if (total === 4) {
     return index === 0 ? 'lg:col-span-12' : 'lg:col-span-4';
   }
+  if (total === 5) {
+    if (index === 0) return 'lg:col-span-12';
+    if (index === 1) return 'lg:col-span-7';
+    if (index === 2) return 'lg:col-span-5';
+    return 'lg:col-span-6';
+  }
   const pattern = [
     'lg:col-span-12',
     'lg:col-span-7',
