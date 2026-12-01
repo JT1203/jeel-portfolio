@@ -11,7 +11,7 @@ export function Portfolio() {
   const location = useLocation();
 
   useEffect(() => {
-    document.title = 'Jeel Talsaniya — Full-Stack Development & AI Automation';
+    document.title = 'Jeel Talsaniya — Junior Software Developer · Full-Stack, AI Automation & Data';
   }, []);
 
   useEffect(() => {

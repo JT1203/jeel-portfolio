@@ -246,10 +246,10 @@ export function Contact() {
         {/* Minimal Footer */}
         <footer className="mt-16 flex flex-col items-start justify-between gap-4 border-t border-[#F5F6F0]/10 py-8 sm:flex-row sm:items-center">
           <div className="font-mono-tech text-xs text-[#9CA4AD]">
-            © 2026 <span className="text-[#F5F6F0]">Jeel Talsaniya</span> · Rajkot, Gujarat
+            © 2026 <span className="text-[#F5F6F0]">Jeel Talsaniya</span> · Full-Stack, AI Automation &amp; Data Systems
           </div>
           <div className="font-mono-tech text-xs text-[#8F98A3]">
-            Built with React, Vite, Tailwind CSS &amp; Motion
+            Rajkot · Open to Ahmedabad &amp; Remote
           </div>
         </footer>
       </div>

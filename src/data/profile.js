@@ -4,8 +4,15 @@
 export const PROFILE = {
   name: 'Jeel Talsaniya',
   monogram: 'JT.',
-  identityLine: 'JEEL TALSANIYA · BCA 2024–2027',
-  brandMessage: 'Full-Stack Development · AI Automation · Data Analytics',
+  identityLine: 'JEEL TALSANIYA · FULL-STACK, DATA & AI AUTOMATION',
+  brandMessage:
+    'Replacing paper workflows and scattered spreadsheets with production web apps, real-time APIs, and automated pipelines.',
+  roleTags: [
+    'Junior Software Developer',
+    'Full-Stack (React / Node.js)',
+    'AI Automation (n8n / Make.com / Python)',
+    'Data & SQL (MySQL / Power BI)',
+  ],
   locationChip: 'Rajkot · Open to Ahmedabad & Remote',
   locationShort: 'Rajkot · Open to Ahmedabad',
   graduating: '2027',

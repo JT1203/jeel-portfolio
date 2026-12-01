@@ -128,18 +128,30 @@ export function Hero() {
               </a>
             </motion.div>
 
-            {/* Core Positioning Keywords Strip */}
+            {/* Core Positioning Keywords & Role Tags Strip */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.45, delay: 0.48 }}
-              className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#F5F6F0]/10 pt-5 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]"
+              className="mt-8 space-y-2.5 border-t border-[#F5F6F0]/10 pt-5"
             >
-              <span className="text-[#F5F6F0]/85">React · Next.js · Node.js</span>
-              <span aria-hidden="true">·</span>
-              <span className="text-[#AEB2FF]">n8n · Make.com · Python</span>
-              <span aria-hidden="true">·</span>
-              <span className="text-[#F5F6F0]/85">SQL · Power BI</span>
+              <div className="flex flex-wrap items-center gap-2">
+                {PROFILE.roleTags.map((tag, idx) => (
+                  <span
+                    key={tag}
+                    className={`border px-2.5 py-1 font-mono-tech text-[11px] tracking-[0.04em] ${
+                      idx === 2
+                        ? 'border-[#777CFF]/40 bg-[#777CFF]/10 text-[#AEB2FF]'
+                        : 'border-[#F5F6F0]/14 bg-[#10141C] text-[#F5F6F0]'
+                    }`}
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono-tech text-[11px] uppercase tracking-[0.12em] text-[#8F98A3]">
+                <span>HTML5 · CSS3 · JavaScript · React · Next.js · Node.js · Python · Java · SQL · n8n · Make.com · Power BI</span>
+              </div>
             </motion.div>
           </div>
 
