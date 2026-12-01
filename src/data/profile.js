@@ -104,7 +104,7 @@ export const PROFILE = {
       items: [
         { name: 'Node.js', core: true },
         { name: 'Python', core: true },
-        { name: 'Java (OOP / Core)', core: true },
+        { name: 'Java (Core / OOP Coursework)', core: true },
         { name: 'PHP', core: true },
         { name: 'Express', core: true },
         { name: 'REST APIs', core: true },
@@ -133,7 +133,7 @@ export const PROFILE = {
         { name: 'SQL', core: true },
         { name: 'MySQL', core: true },
         { name: 'SQLite', core: true },
-        { name: 'Power BI (Reporting)', core: true },
+        { name: 'Power BI (BI Reporting)', core: true },
         { name: 'Excel (.xlsx)', core: true },
         { name: 'Git & GitHub', core: true },
         { name: 'VS Code', core: true },

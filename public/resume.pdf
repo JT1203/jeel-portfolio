@@ -6,85 +6,79 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1876 >>
+<< /Length 4125 >>
 stream
-BT
-/F1 18 Tf
-54 750 Td
-(JEEL TALSANIYA) Tj
-/F1 10.5 Tf
-0 -22 Td
-(Full-Stack Development | AI Automation | Data Analytics) Tj
-0 -16 Td
-(Rajkot, Gujarat, India \(Open to Ahmedabad\) | GitHub: https://github.com/JT1203) Tj
-0 -16 Td
-(Portfolio Source & Projects: https://github.com/JT1203/jeel-portfolio) Tj
-0 -16 Td
-() Tj
-0 -16 Td
-(SUMMARY) Tj
-0 -16 Td
-(Final-year BCA student \(2024-2027\) building React/Next.js web applications,) Tj
-0 -16 Td
-(n8n/Make.com workflow automations, and SQL/Python data tools.) Tj
-0 -16 Td
-() Tj
-0 -16 Td
-(EDUCATION & EXPERIENCE) Tj
-0 -16 Td
-(2024 - 2027 | Bachelor of Computer Applications \(BCA\)) Tj
-0 -16 Td
-(Sarvodaya College of Computer Science / Saurashtra University) Tj
-0 -16 Td
-(2026 | Internship at Sineva AI - SaaS Interface & Workflow Contributor) Tj
-0 -16 Td
-(2026 - Present | Founder & Builder at AIVA Labs \(Independent Studio\)) Tj
-0 -16 Td
-() Tj
-0 -16 Td
-(SELECTED PROJECTS) Tj
-0 -16 Td
-(1. Jeel Elegant Surfaces \(Live\) - Flooring visualizer, sq. ft. cost estimator, WhatsApp lead flow) Tj
-0 -16 Td
-(2. Bajrang QR Ordering \(Prototype\) - 4-role QR ordering, SSE live sync, 7-sheet .xlsx, Make/n8n) Tj
-0 -16 Td
-(3. ClipForge \(Prototype\) - React + Python local whisper.cpp & OpenCV 9:16 clipping pipeline) Tj
-0 -16 Td
-(4. HydraFit Gym OS \(Prototype\) - Role-scoped memberships, QR /checkin, trainers & renewals) Tj
-0 -16 Td
-(5. InternX \(Academic\) - PHP & MySQL student/company/admin internship portal) Tj
-0 -16 Td
-() Tj
-0 -16 Td
-(TECHNICAL STACK) Tj
-0 -16 Td
-(Frontend: HTML5, CSS3, JavaScript \(ES6+\), React, Next.js, Tailwind CSS, Vite) Tj
-0 -16 Td
-(Backend & Core: Node.js, Python, Java \(Core/OOP\), PHP, Express, REST APIs) Tj
-0 -16 Td
-(Automation & AI: Workflow Automation, n8n, Make.com, Webhooks, SSE, AI APIs) Tj
-0 -16 Td
-(Data & Tooling: SQL, MySQL, SQLite, Power BI, Excel \(.xlsx\), Git & GitHub) Tj
-0 -16 Td
-ET
+BT /F2 20 Tf 50 748 Td (JEEL TALSANIYA) Tj ET
+BT /F2 10 Tf 50 730 Td (Full-Stack Development  |  AI Automation  |  Data Analytics) Tj ET
+BT /F1 9.5 Tf 50 715 Td (Rajkot, Gujarat, India \(Open to Ahmedabad\)   |   GitHub: github.com/JT1203) Tj ET
+BT /F1 9.5 Tf 50 701 Td (Portfolio Repo: github.com/JT1203/jeel-portfolio   |   AIVA Labs: github.com/JT1203/Aiva-Labs) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 693 m 562 693 l S
+BT /F2 10.5 Tf 50 673 Td (PROFESSIONAL SUMMARY) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 668 m 562 668 l S
+BT /F1 9.5 Tf 50 653 Td (Final-year BCA student \(2024-2027\) building React/Next.js web applications, Node.js APIs,) Tj ET
+BT /F1 9.5 Tf 50 639 Td (n8n/Make.com workflow automations, and SQL/Python data tools. Seeking Junior Software) Tj ET
+BT /F1 9.5 Tf 50 625 Td (Developer, Full-Stack, Data Analyst, or AI Automation roles in Ahmedabad or Rajkot.) Tj ET
+BT /F2 10.5 Tf 50 601 Td (EDUCATION) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 596 m 562 596 l S
+BT /F2 9.5 Tf 50 581 Td (BCA —) Tj ET
+BT /F1 9.5 Tf 80 581 Td (Sarvodaya College of Computer Science, Saurashtra University \(2024 - 2027\)) Tj ET
+BT /F1 9.5 Tf 50 567 Td (Coursework: Java \(Core/OOP\), SQL/MySQL, Web Technologies \(HTML/CSS/JS/PHP\), Software Engineering.) Tj ET
+BT /F2 10.5 Tf 50 543 Td (EXPERIENCE & INITIATIVES) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 538 m 562 538 l S
+BT /F2 9.5 Tf 50 523 Td (Sineva AI \(Internship\) —) Tj ET
+BT /F1 9.5 Tf 178.8 523 Td (SaaS Interface & Workflow Contributor \(2026\)) Tj ET
+BT /F1 9.5 Tf 60 509 Td (Contributed to SaaS frontend modules and workflow automation in a commercial team codebase.) Tj ET
+BT /F2 9.5 Tf 50 495 Td (AIVA Labs \(Independent Initiative\) —) Tj ET
+BT /F1 9.5 Tf 241.20000000000002 495 Td (Builder & Digital Engineering Studio \(2026 - Present\)) Tj ET
+BT /F1 9.5 Tf 60 481 Td (Delivered live client website \(Jeel Elegant Surfaces\) and operational SMB software prototypes.) Tj ET
+BT /F2 10.5 Tf 50 457 Td (SELECTED ENGINEERING PROJECTS) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 452 m 562 452 l S
+BT /F2 9.5 Tf 50 437 Td (Jeel Elegant Surfaces \(Live\):) Tj ET
+BT /F1 9.5 Tf 204.8 437 Td (Live static client site \(Hostinger\) + Next.js 15 refactor: 8-category) Tj ET
+BT /F1 9.5 Tf 60 423 Td (surface visualizer, sq. ft. installation labour estimator, and pre-filled WhatsApp enquiry flow.) Tj ET
+BT /F2 9.5 Tf 50 409 Td (Bajrang QR Ordering \(Prototype\):) Tj ET
+BT /F1 9.5 Tf 220.4 409 Td (4-role restaurant platform \(Customer QR in EN/GU/HI, Waiter, Kitchen KDS,) Tj ET
+BT /F1 9.5 Tf 60 395 Td (Admin\) with Next.js, SQLite, SSE real-time sync, JWT RBAC, 7-sheet .xlsx, Make/n8n webhooks.) Tj ET
+BT /F2 9.5 Tf 50 381 Td (ClipForge \(Prototype\):) Tj ET
+BT /F1 9.5 Tf 168.4 381 Td (Privacy-first local AI video clipper pairing React + Vite with Python FastAPI,) Tj ET
+BT /F1 9.5 Tf 60 367 Td (yt-dlp, whisper.cpp word timestamps, hybrid scoring, OpenCV 9:16 tracking, and ASS captions.) Tj ET
+BT /F2 9.5 Tf 50 353 Td (HydraFit Gym OS \(Prototype\):) Tj ET
+BT /F1 9.5 Tf 199.6 353 Td (Role-scoped gym operations portal \(Owner/Reception/Trainer/Member\) with) Tj ET
+BT /F1 9.5 Tf 60 339 Td (QR /checkin attendance, renewal queue, receipts, and 23-table MySQL 8+ schema.) Tj ET
+BT /F2 9.5 Tf 50 325 Td (InternX \(Academic\):) Tj ET
+BT /F1 9.5 Tf 152.8 325 Td (Three-portal campus recruitment system \(Student, Company, Admin\) in PHP & MySQL.) Tj ET
+BT /F2 10.5 Tf 50 301 Td (TECHNICAL STACK) Tj ET
+0.75 w 0.78 0.78 0.78 RG 50 296 m 562 296 l S
+BT /F2 9.5 Tf 50 281 Td (Frontend:) Tj ET
+BT /F1 9.5 Tf 100.80000000000001 281 Td (HTML5, CSS3, JavaScript \(ES6+\), React, Next.js, Tailwind CSS, Vite, Motion) Tj ET
+BT /F2 9.5 Tf 50 267 Td (Backend & Core:) Tj ET
+BT /F1 9.5 Tf 132 267 Td (Node.js, Python, Java \(Core/OOP Coursework\), PHP, Express, REST APIs) Tj ET
+BT /F2 9.5 Tf 50 253 Td (Automation & AI:) Tj ET
+BT /F1 9.5 Tf 137.2 253 Td (Workflow Automation, n8n, Make.com, Webhooks, Server-Sent Events \(SSE\), AI APIs) Tj ET
+BT /F2 9.5 Tf 50 239 Td (Data & Tooling:) Tj ET
+BT /F1 9.5 Tf 132 239 Td (SQL, MySQL, SQLite, Power BI \(BI Reporting\), Excel \(.xlsx\), Git & GitHub) Tj ET
 endstream
 endobj
 5 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
 xref
-0 6
+0 7
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000241 00000 n 
-0000002169 00000 n 
+0000000251 00000 n 
+0000004428 00000 n 
+0000004498 00000 n 
 trailer
-<< /Size 6 /Root 1 0 R >>
+<< /Size 7 /Root 1 0 R >>
 startxref
-2239
+4573
 %%EOF

@@ -245,7 +245,7 @@ export const PROJECTS = [
       ],
       architecture: [
         'Next.js + React + TypeScript client views backed by RESTful route handlers (/api/members, /api/attendance, /api/renewals, /api/payments).',
-        'Structured relational schema definition (database/schema.sql) alongside local JSON state storage for rapid prototyping.',
+        '23-table MySQL 8+ reference schema (database/schema.sql) modeling branches, RBAC roles/permissions, trainers, memberships, attendance, and payments alongside local JSON prototype state.',
         'Lucide React iconography and Tailwind CSS responsive layout.',
       ],
       challenges: [

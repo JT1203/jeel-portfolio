@@ -79,8 +79,9 @@ export function About() {
                 <ArrowDownToLine className="h-3.5 w-3.5" aria-hidden="true" />
               </a>
 
-              {PROFILE.socials.map((social) =>
-                social.href ? (
+              {PROFILE.socials
+                .filter((social) => Boolean(social.href))
+                .map((social) => (
                   <a
                     key={social.id}
                     href={social.href}
@@ -91,16 +92,7 @@ export function About() {
                     <span>{social.label}</span>
                     <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
                   </a>
-                ) : (
-                  <span
-                    key={social.id}
-                    className="inline-flex items-center gap-2 border border-dashed border-[#F5F6F0]/18 bg-[#0E121A]/60 px-4 py-3 font-mono-tech text-xs uppercase tracking-[0.1em] text-[#8F98A3]"
-                  >
-                    <span>{social.label}</span>
-                    <span className="text-[10px]">({social.status})</span>
-                  </span>
-                )
-              )}
+                ))}
             </div>
           </div>
         </div>

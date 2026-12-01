@@ -58,10 +58,10 @@ export function Contact() {
               {PROFILE.contact.availabilityNote}
             </p>
 
-            {/* Email Block */}
+            {/* Direct Channels & Email Block */}
             <div className="mt-7 border border-[#F5F6F0]/12 p-5 surface-milled sm:p-6">
               <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
-                Direct Email
+                {verifiedEmail ? 'Direct Email' : 'Direct Channels'}
               </div>
 
               {verifiedEmail ? (
@@ -95,48 +95,41 @@ export function Contact() {
               ) : (
                 <div className="mt-3 space-y-2">
                   <div className="font-display text-lg font-semibold text-[#F5F6F0]">
-                    Email address being finalized
+                    Connect via GitHub or copy an interview brief
                   </div>
                   <p className="text-sm leading-relaxed text-[#9CA4AD]">
-                    Reach out via GitHub or prepare an interview/project brief using the builder on the right.
+                    Use the Quick Intro Brief Builder to copy a structured message, or inspect source code and projects on GitHub.
                   </p>
                 </div>
               )}
             </div>
 
-            {/* Social & Studio Links */}
-            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
-              {PROFILE.socials.map((social) =>
-                social.href ? (
+            {/* Active Social & Studio Links */}
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {PROFILE.socials
+                .filter((social) => Boolean(social.href))
+                .map((social) => (
                   <a
                     key={social.id}
                     href={social.href}
                     target="_blank"
                     rel="noreferrer noopener"
-                    className="group flex items-center justify-between border border-[#F5F6F0]/14 bg-[#10141C] px-4 py-3.5 transition-colors hover:border-[#C4F56D]"
+                    className="group flex items-center justify-between border border-[#F5F6F0]/14 bg-[#0E121A] px-4 py-3.5 transition-colors hover:border-[#C4F56D]"
                   >
-                    <span className="font-display text-sm font-semibold text-[#F5F6F0] group-hover:text-[#C4F56D]">
-                      {social.label}
-                    </span>
+                    <div>
+                      <div className="font-display text-sm font-semibold text-[#F5F6F0] group-hover:text-[#C4F56D]">
+                        {social.label}
+                      </div>
+                      <div className="mt-0.5 font-mono-tech text-[10px] text-[#8F98A3]">
+                        {social.status}
+                      </div>
+                    </div>
                     <ArrowUpRight
                       className="h-4 w-4 text-[#9CA4AD] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#C4F56D]"
                       aria-hidden="true"
                     />
                   </a>
-                ) : (
-                  <div
-                    key={social.id}
-                    className="flex items-center justify-between border border-dashed border-[#F5F6F0]/14 bg-[#10141C]/50 px-4 py-3.5"
-                  >
-                    <span className="font-display text-sm font-medium text-[#9CA4AD]">
-                      {social.label}
-                    </span>
-                    <span className="font-mono-tech text-[10px] uppercase tracking-[0.08em] text-[#8F98A3]">
-                      {social.status}
-                    </span>
-                  </div>
-                )
-              )}
+                ))}
             </div>
           </div>
 
