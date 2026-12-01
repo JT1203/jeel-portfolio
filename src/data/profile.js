@@ -13,12 +13,12 @@ export const PROFILE = {
     'AI Automation (n8n / Make.com / Python)',
     'Data & SQL (MySQL / Power BI)',
   ],
-  locationChip: 'Rajkot · Open to Ahmedabad & Remote',
+  locationChip: 'Rajkot · Open to Ahmedabad, Gujarat',
   locationShort: 'Rajkot · Open to Ahmedabad',
   graduating: '2027',
   heroLines: ['FULL-STACK WEB,', 'AI AUTOMATION', '& DATA SYSTEMS.'],
   intro:
-    'Final-year BCA student (2024–2027) building React/Next.js web applications, n8n/Make.com workflow automations, and SQL/Python data tools—open to Junior Software, Data & AI roles in Ahmedabad or remote.',
+    'Final-year BCA student (2024–2027) building React/Next.js web applications, n8n/Make.com workflow automations, and SQL/Python data tools—open to Junior Software, Data & AI roles in Ahmedabad and Rajkot.',
   resume: {
     url: '/resume.pdf',
     fileName: 'Jeel-Talsaniya-Resume.pdf',
@@ -28,7 +28,7 @@ export const PROFILE = {
     email: '',
     headline: 'OPEN TO JUNIOR SOFTWARE, DATA & AI ROLES.',
     availabilityNote:
-      'Available for technical interviews and entry-level roles in Ahmedabad, Rajkot, or remote engineering teams.',
+      'Available for technical interviews and entry-level roles with engineering teams in Ahmedabad and Rajkot, Gujarat.',
   },
   socials: [
     {
@@ -175,7 +175,7 @@ export const PROFILE = {
     paragraphs: [
       'While completing my BCA in Rajkot, I focused on replacing manual registers, paper order slips, and scattered WhatsApp threads with structured web software. That practical constraint shaped how I design interfaces, databases, and automation hooks.',
       'Through AIVA Labs and independent builds, I have shipped a live flooring website with an installation cost estimator (Jeel Elegant Surfaces), built a 4-role restaurant QR ordering system with SSE sync and Make.com/n8n webhooks (Bajrang QR Ordering), and engineered a local Python + whisper.cpp video clipping pipeline (ClipForge).',
-      'I am seeking an entry-level Software Developer, Data Analyst, or Junior AI Automation role in Ahmedabad (or remote) where I can contribute to production codebases, write clean SQL and JavaScript/React, and grow through disciplined engineering code reviews.',
+      'I am seeking an entry-level Software Developer, Data Analyst, or Junior AI Automation role in Ahmedabad or Rajkot where I can contribute to production codebases, write clean SQL and JavaScript/React, and grow through disciplined engineering code reviews.',
     ],
   },
 };

@@ -249,7 +249,7 @@ export function Contact() {
             © 2026 <span className="text-[#F5F6F0]">Jeel Talsaniya</span> · Full-Stack, AI Automation &amp; Data Systems
           </div>
           <div className="font-mono-tech text-xs text-[#8F98A3]">
-            Rajkot · Open to Ahmedabad &amp; Remote
+            Rajkot · Open to Ahmedabad, Gujarat
           </div>
         </footer>
       </div>
