@@ -127,7 +127,7 @@ export function HeroComposition() {
                 className="flex items-center justify-between border border-[#F5F6F0]/8 bg-[#10141C] px-3 py-2"
               >
                 <div className="flex items-center gap-2.5">
-                  <span className="font-mono-tech text-[10px] text-[#6C7582]">
+                  <span className="font-mono-tech text-[10px] text-[#8F98A3]">
                     0{idx + 1}
                   </span>
                   <span className="text-xs font-medium text-[#F5F6F0]">{layer.label}</span>
@@ -138,7 +138,7 @@ export function HeroComposition() {
           </div>
 
           <div className="mt-4 flex items-center justify-between border-t border-[#F5F6F0]/10 pt-3">
-            <span className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+            <span className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
               Rajkot · IN
             </span>
             <Link
@@ -154,15 +154,15 @@ export function HeroComposition() {
         {/* Lower subtle architectural preview strip */}
         <div className="grid grid-cols-3 gap-2">
           <div className="border border-[#F5F6F0]/10 bg-[#090B0F] p-2.5">
-            <div className="font-mono-tech text-[10px] text-[#6C7582]">STACK</div>
+            <div className="font-mono-tech text-[10px] text-[#8F98A3]">STACK</div>
             <div className="mt-0.5 font-mono-tech text-xs text-[#F5F6F0]">React · Node</div>
           </div>
           <div className="border border-[#F5F6F0]/10 bg-[#090B0F] p-2.5">
-            <div className="font-mono-tech text-[10px] text-[#6C7582]">AUTOMATION</div>
+            <div className="font-mono-tech text-[10px] text-[#8F98A3]">AUTOMATION</div>
             <div className="mt-0.5 font-mono-tech text-xs text-[#F5F6F0]">Make · n8n</div>
           </div>
           <div className="border border-[#F5F6F0]/10 bg-[#090B0F] p-2.5">
-            <div className="font-mono-tech text-[10px] text-[#6C7582]">DATA</div>
+            <div className="font-mono-tech text-[10px] text-[#8F98A3]">DATA</div>
             <div className="mt-0.5 font-mono-tech text-xs text-[#F5F6F0]">SQL · Python</div>
           </div>
         </div>

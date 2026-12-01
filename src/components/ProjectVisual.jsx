@@ -10,12 +10,17 @@ export function ProjectVisual({ project, screen, className = '', isInteractive =
 
   if (imageSrc) {
     const isContain = screen?.fit === 'contain';
+    const imgWidth = screen?.width || project.thumbnailWidth;
+    const imgHeight = screen?.height || project.thumbnailHeight;
     return (
       <div className={`relative overflow-hidden bg-[#0D1017] ${className}`}>
         <img
           src={imageSrc}
           alt={screen?.label || project.thumbnailAlt || project.name}
+          width={imgWidth}
+          height={imgHeight}
           loading="lazy"
+          decoding="async"
           className={`h-full w-full transition-transform duration-500 ease-out ${
             isContain
               ? 'object-contain p-4 sm:p-6'
@@ -67,7 +72,7 @@ export function ProjectVisual({ project, screen, className = '', isInteractive =
           <span className="border border-[#F5F6F0]/15 bg-[#090B0F]/90 px-2.5 py-1 font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#9CA4AD]">
             {project.status === 'Private' ? 'Confidential · Schematic' : `${project.status} · UI Schematic`}
           </span>
-          <span className="font-mono-tech text-[10px] text-[#6C7582]">{project.id}</span>
+          <span className="font-mono-tech text-[10px] text-[#8F98A3]">{project.id}</span>
         </div>
 
         {key === 'bajrang' && <BajrangSchematic />}
@@ -193,8 +198,8 @@ function SinevaSchematic() {
       <div className="mt-2 font-display text-sm font-medium text-[#F5F6F0]">
         Commercial SaaS UI &amp; Workflow Contributions
       </div>
-      <div className="mt-1 font-mono-tech text-[11px] text-[#6C7582]">
-        Screenshots &amp; exact dates held pending formal sign-off.
+      <div className="mt-1 font-mono-tech text-[11px] text-[#8F98A3]">
+        Screenshots &amp; proprietary details withheld under NDA.
       </div>
     </div>
   );

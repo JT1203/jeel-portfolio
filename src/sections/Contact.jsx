@@ -60,7 +60,7 @@ export function Contact() {
 
             {/* Email Block */}
             <div className="mt-7 border border-[#F5F6F0]/12 bg-[#10141C] p-5 sm:p-6">
-              <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#6C7582]">
+              <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
                 Direct Email
               </div>
 
@@ -95,12 +95,10 @@ export function Contact() {
               ) : (
                 <div className="mt-3 space-y-2">
                   <div className="font-display text-lg font-semibold text-[#F5F6F0]">
-                    Professional email pending confirmation
+                    Email address being finalized
                   </div>
-                  <p className="font-mono-tech text-xs leading-relaxed text-[#9CA4AD]">
-                    Pre-launch safeguard: no placeholder email is shown. Set{' '}
-                    <code className="text-[#C4F56D]">PROFILE.contact.email</code> in{' '}
-                    <code className="text-[#F5F6F0]">src/data/profile.js</code> to activate one-click mailto and copy-email actions.
+                  <p className="text-sm leading-relaxed text-[#9CA4AD]">
+                    Reach out via GitHub or prepare an interview/project brief using the builder on the right.
                   </p>
                 </div>
               )}
@@ -133,7 +131,7 @@ export function Contact() {
                     <span className="font-display text-sm font-medium text-[#9CA4AD]">
                       {social.label}
                     </span>
-                    <span className="font-mono-tech text-[10px] uppercase tracking-[0.08em] text-[#6C7582]">
+                    <span className="font-mono-tech text-[10px] uppercase tracking-[0.08em] text-[#8F98A3]">
                       {social.status}
                     </span>
                   </div>
@@ -171,7 +169,7 @@ export function Contact() {
                     value={senderName}
                     onChange={(e) => setSenderName(e.target.value)}
                     placeholder="e.g. Priya · Engineering Recruiter"
-                    className="mt-1.5 w-full border border-[#F5F6F0]/15 bg-[#090B0F] px-3.5 py-2.5 text-sm text-[#F5F6F0] placeholder:text-[#6C7582] focus:border-[#C4F56D] focus:outline-none"
+                    className="mt-1.5 w-full border border-[#F5F6F0]/15 bg-[#090B0F] px-3.5 py-2.5 text-sm text-[#F5F6F0] placeholder:text-[#8F98A3] focus:border-[#C4F56D] focus:outline-none"
                   />
                 </div>
 
@@ -208,7 +206,7 @@ export function Contact() {
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Share role scope, timeline, or problem statement..."
-                    className="mt-1.5 w-full border border-[#F5F6F0]/15 bg-[#090B0F] px-3.5 py-2.5 text-sm text-[#F5F6F0] placeholder:text-[#6C7582] focus:border-[#C4F56D] focus:outline-none"
+                    className="mt-1.5 w-full border border-[#F5F6F0]/15 bg-[#090B0F] px-3.5 py-2.5 text-sm text-[#F5F6F0] placeholder:text-[#8F98A3] focus:border-[#C4F56D] focus:outline-none"
                   />
                 </div>
 
@@ -250,7 +248,7 @@ export function Contact() {
           <div className="font-mono-tech text-xs text-[#9CA4AD]">
             © 2026 <span className="text-[#F5F6F0]">Jeel Talsaniya</span> · Rajkot, Gujarat
           </div>
-          <div className="font-mono-tech text-xs text-[#6C7582]">
+          <div className="font-mono-tech text-xs text-[#8F98A3]">
             Built with React, Vite, Tailwind CSS &amp; Motion
           </div>
         </footer>

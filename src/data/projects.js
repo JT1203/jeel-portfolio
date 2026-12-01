@@ -30,36 +30,48 @@ export const PROJECTS = [
     name: 'Jeel Elegant Surfaces',
     subtitle: 'Flooring & Interior Surface Showcase + Cost Estimator',
     oneLiner:
-      'Live business website with an interactive surface material visualizer, labour cost estimator, and WhatsApp enquiry flow.',
+      'Built and deployed a responsive flooring catalogue, 8-category surface visualizer, and sq. ft. installation labour estimator with pre-filled WhatsApp enquiry routing.',
     categories: ['Web Apps', 'Business'],
     status: 'Live',
     year: '2026',
     role: 'Design, Frontend Engineering & Deployment',
-    context: 'Client Build via AIVA Labs · Rajkot, Gujarat',
+    context: 'Live Client Build via AIVA Labs · Rajkot, Gujarat',
     bentoSpan: 'lg:col-span-7',
     featured: true,
     mainFeatured: true,
     hasRealScreenshots: true,
-    thumbnail: '/projects/jeel-desktop.png',
-    thumbnailAlt: 'Desktop hero view of Jeel Elegant Surfaces website showing wooden, SPC, and gym rubber flooring categories',
-    tech: ['HTML5', 'CSS3', 'JavaScript', 'JSON-LD', 'WhatsApp Flow'],
+    thumbnail: '/projects/jeel-desktop.webp',
+    thumbnailWidth: 1440,
+    thumbnailHeight: 900,
+    thumbnailAlt:
+      'Desktop hero view of Jeel Elegant Surfaces website showing wooden, SPC, and gym rubber flooring categories',
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'Next.js 15 (v2)', 'JSON-LD'],
     liveUrl: 'https://skyblue-newt-507375.hostingersite.com/index.html',
     repoUrl: '', // Update when jeel-elegant-surfaces repo is pushed
     screens: [
       {
-        src: '/projects/jeel-desktop.png',
+        src: '/projects/jeel-desktop.webp',
+        width: 1440,
+        height: 900,
         label: '01 / Desktop Homepage & Surface Categories',
-        caption: 'High-contrast editorial hero introducing flooring services with direct category chips and clear consultation CTAs.',
+        caption:
+          'High-contrast editorial hero introducing flooring services with direct category chips and clear consultation CTAs.',
       },
       {
-        src: '/projects/jeel-estimator.png',
+        src: '/projects/jeel-estimator.webp',
+        width: 1440,
+        height: 900,
         label: '02 / Installation Cost Estimator & Consultation',
-        caption: 'Interactive sq. ft. labour estimator paired with a structured consultation request form.',
+        caption:
+          'Interactive sq. ft. labour estimator paired with a structured consultation request form.',
       },
       {
-        src: '/projects/jeel-mobile.png',
+        src: '/projects/jeel-mobile.webp',
+        width: 780,
+        height: 1688,
         label: '03 / Responsive Mobile Navigation & Flow',
-        caption: 'Mobile-first layout tuned for quick thumb navigation and instant WhatsApp enquiry handoff.',
+        caption:
+          'Mobile-first layout tuned for quick thumb navigation and instant WhatsApp enquiry handoff.',
         fit: 'contain',
       },
     ],
@@ -67,18 +79,17 @@ export const PROJECTS = [
       problem:
         'Jeel Elegant Surfaces offers 8+ flooring and surface installation categories across Rajkot and Gujarat, but lacked a structured online presence where homeowners, interior designers, and gym owners could inspect surface categories and estimate labour budgets before calling.',
       roleSummary:
-        'Designed and built the complete multi-page static website, including dedicated service pages, interactive surface visualizer, labour cost estimator, structured Schema.org metadata, and static hosting deployment.',
+        'Designed and built the complete multi-page production static website (v1 live on Hostinger), including dedicated service pages, interactive surface visualizer, labour cost estimator, and Schema.org metadata—followed by a v2 Next.js 15 + TypeScript refactor.',
       whatWorks: [
         'Dedicated service pages covering Wooden Flooring, SPC Flooring, Gym Rubber Tiles, Artificial Grass, Carpets, PVC Planks, and Deck Flooring.',
         'Interactive Surface Visualizer allowing visitors to switch between flooring textures and inspect specifications directly in the browser.',
-        'Installation Cost Estimator (contact.html) calculating rough labour budget ranges from surface type and project square footage.',
+        'Installation Cost Estimator calculating rough labour budget ranges from surface type and project square footage.',
         'Mobile-optimized layout with lightbox gallery and pre-filled WhatsApp enquiry routing.',
       ],
       architecture: [
-        'Semantic HTML5 multi-page structure with zero framework bloat for fast initial paint on static Hostinger hosting.',
-        'Modular CSS3 layout with Cormorant Garamond & Source Sans 3 typography pairing and responsive breakpoints.',
-        'Vanilla JavaScript modules powering the Surface Visualizer state, estimator math, and gallery lightbox.',
+        'Production v1: Semantic HTML5, CSS3, and modular Vanilla JavaScript deployed on Hostinger static hosting for fast initial paint.',
         'LocalBusiness JSON-LD structured data for local search visibility.',
+        'v2 Refactor (Next.js 15, React 19, TypeScript, Tailwind CSS): Componentized into SurfaceVisualizer, CostEstimator, RoomFinder, and ConsultationForm.',
       ],
       challenges: [
         'Keeping installation-labour-only estimates transparent so prospects understand materials are priced separately before requesting a site visit.',
@@ -92,8 +103,8 @@ export const PROJECTS = [
     name: 'Bajrang QR Ordering',
     subtitle: '4-Role Restaurant Operations & Webhook Platform',
     oneLiner:
-      'Real-time table QR ordering in English, Gujarati, and Hindi synced across Customer, Waiter, Kitchen Display (KDS), and Admin.',
-    categories: ['Web Apps', 'Automation', 'Business'],
+      'Engineered a 4-role restaurant system (Multilingual QR Menu, Waiter, Kitchen Display, Admin) with SSE live sync, 7-sheet .xlsx export, and Make/n8n webhooks.',
+    categories: ['Web Apps', 'Automation', 'Business', 'Data'],
     status: 'Prototype',
     year: '2026',
     role: 'Full-Stack Architecture & Automation Design',
@@ -103,7 +114,8 @@ export const PROJECTS = [
     mainFeatured: true,
     hasRealScreenshots: false,
     visualKey: 'bajrang',
-    thumbnailAlt: 'Architectural UI schematic of Bajrang QR Ordering syncing table menu, waiter queue, kitchen display, and webhooks',
+    thumbnailAlt:
+      'Architectural UI schematic of Bajrang QR Ordering syncing table menu, waiter queue, kitchen display, and webhooks',
     tech: ['Next.js', 'React', 'SQLite', 'SSE', 'Make / n8n'],
     liveUrl: '',
     repoUrl: '', // Update when bajrang-qr-ordering repo is pushed
@@ -111,7 +123,8 @@ export const PROJECTS = [
       {
         visualKey: 'bajrang',
         label: '01 / Synced 4-Role Real-Time Architecture',
-        caption: 'Architectural UI schematic mapped directly to the implemented /table/[code], /waiter, /kitchen, and /admin routes.',
+        caption:
+          'Architectural UI schematic mapped directly to the implemented /table/[code], /waiter, /kitchen, and /admin routes.',
       },
     ],
     caseStudy: {
@@ -139,22 +152,75 @@ export const PROJECTS = [
   },
   {
     id: 'PRJ-03',
+    slug: 'clipforge-pipeline',
+    name: 'ClipForge',
+    subtitle: 'Local Privacy-First AI Video Clipping Tool',
+    oneLiner:
+      'Built a privacy-first short-form video clipper pairing React + Vite with a Python backend for whisper.cpp transcription, viral scoring, and 9:16 OpenCV reframing.',
+    categories: ['Automation', 'Data'],
+    status: 'Prototype',
+    year: '2026',
+    role: 'Pipeline & Full-Stack Builder',
+    context: 'Personal Prototype · Local AI Workflow',
+    bentoSpan: 'lg:col-span-5',
+    featured: true,
+    mainFeatured: true,
+    hasRealScreenshots: false,
+    visualKey: 'clipforge',
+    thumbnailAlt:
+      'Pipeline schematic for ClipForge showing ingestion, whisper.cpp transcription, scoring, and 9:16 video export',
+    tech: ['React', 'Vite', 'Python', 'whisper.cpp', 'OpenCV'],
+    liveUrl: '',
+    repoUrl: '', // Update when clipforge repo is pushed
+    screens: [
+      {
+        visualKey: 'clipforge',
+        label: '01 / Local AI Transcription & Reframing Pipeline',
+        caption:
+          'Modular processing pipeline built to run 100% locally with optional free-tier LLM scoring.',
+      },
+    ],
+    caseStudy: {
+      problem:
+        'Cloud AI clipping SaaS tools lock creators behind recurring subscriptions and upload long raw videos to third-party servers just to extract short-form vertical clips.',
+      roleSummary:
+        'Built a local-first tool pairing a React + Vite frontend with a Python backend that orchestrates yt-dlp, whisper.cpp, OpenCV face-tracking, and FFmpeg ASS caption rendering.',
+      whatWorks: [
+        'Video/audio ingestion from local files or YouTube URLs alongside SQLite checkpoint resume.',
+        'Word-level transcription using local whisper.cpp GGML models (supporting English, Hindi, Gujarati, and Hinglish) plus optional Groq free API.',
+        'Hybrid segment scoring combining audio energy spikes, hook heuristics, and optional Ollama/Gemini/Groq scoring.',
+        '9:16 vertical reframing with OpenCV face-tracking and styled ASS/SRT/VTT caption export.',
+      ],
+      architecture: [
+        'React + Vite + TypeScript frontend communicating with a Python FastAPI backend.',
+        'Local media toolchain: yt-dlp, whisper-cli.exe, deep-translator, OpenCV, and FFmpeg.',
+        'SQLite project library preserving checkpoints so long runs can resume safely.',
+      ],
+      challenges: [
+        'Synchronizing word-level timestamps cleanly into readable safe-zone ASS subtitle presets for 1080x1920 vertical exports.',
+        'Handling bilingual Hinglish/Gujarati transcripts while keeping translation optional.',
+      ],
+    },
+  },
+  {
+    id: 'PRJ-04',
     slug: 'hydrafit-gym-os',
     name: 'HydraFit Gym OS',
     subtitle: 'Memberships, QR Check-In & Renewal Management',
     oneLiner:
-      'Role-based fitness studio operations portal managing member plans, QR attendance check-in, trainer rosters, and fee renewals.',
+      'Developed a role-scoped gym management app covering member plans, /checkin QR attendance, trainer rosters, and renewal/payment tracking.',
     categories: ['Web Apps', 'Data', 'Business'],
     status: 'Prototype',
     year: '2026',
     role: 'Full-Stack Prototype Engineering',
     context: 'Local Prototype · Business Operations System',
-    bentoSpan: 'lg:col-span-5',
+    bentoSpan: 'lg:col-span-7',
     featured: true,
-    mainFeatured: false,
+    mainFeatured: true,
     hasRealScreenshots: false,
     visualKey: 'hydrafit',
-    thumbnailAlt: 'Architectural UI schematic of HydraFit Gym OS showing member management, QR attendance, and renewal queues',
+    thumbnailAlt:
+      'Architectural UI schematic of HydraFit Gym OS showing member management, QR attendance, and renewal queues',
     tech: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'QR Code'],
     liveUrl: '',
     repoUrl: '', // Update when hydrafit-gym-os repo is pushed
@@ -162,7 +228,8 @@ export const PROJECTS = [
       {
         visualKey: 'hydrafit',
         label: '01 / Role-Based Gym Operations Overview',
-        caption: 'System schematic reflecting the implemented Owner, Reception, Trainer, and Member operational views.',
+        caption:
+          'System schematic reflecting the implemented Owner, Reception, Trainer, and Member operational views.',
       },
     ],
     caseStudy: {
@@ -188,55 +255,6 @@ export const PROJECTS = [
     },
   },
   {
-    id: 'PRJ-04',
-    slug: 'clipforge-pipeline',
-    name: 'ClipForge',
-    subtitle: 'Local Privacy-First AI Video Clipping Tool',
-    oneLiner:
-      'End-to-end pipeline ingesting video/YouTube, running whisper.cpp transcription, hybrid viral scoring, and 9:16 OpenCV reframing.',
-    categories: ['Automation', 'Data'],
-    status: 'Prototype',
-    year: '2026',
-    role: 'Pipeline & Full-Stack Builder',
-    context: 'Personal Prototype · Local AI Workflow',
-    bentoSpan: 'lg:col-span-7',
-    featured: false,
-    hasRealScreenshots: false,
-    visualKey: 'clipforge',
-    thumbnailAlt: 'Pipeline schematic for ClipForge showing ingestion, whisper.cpp transcription, scoring, and 9:16 video export',
-    tech: ['React', 'Vite', 'Python', 'whisper.cpp', 'OpenCV'],
-    liveUrl: '',
-    repoUrl: '', // Update when clipforge repo is pushed
-    screens: [
-      {
-        visualKey: 'clipforge',
-        label: '01 / Local AI Transcription & Reframing Pipeline',
-        caption: 'Modular processing pipeline built to run 100% locally with optional free-tier LLM scoring.',
-      },
-    ],
-    caseStudy: {
-      problem:
-        'Cloud AI clipping SaaS tools lock creators behind recurring subscriptions and upload long raw videos to third-party servers just to extract short-form vertical clips.',
-      roleSummary:
-        'Built a local-first tool pairing a React + Vite frontend with a Python backend that orchestrates yt-dlp, whisper.cpp, OpenCV face-tracking, and FFmpeg ASS caption rendering.',
-      whatWorks: [
-        'Video/audio ingestion from local files or YouTube URLs alongside SQLite checkpoint resume.',
-        'Word-level transcription using local whisper.cpp GGML models (supporting English, Hindi, Gujarati, and Hinglish) plus optional Groq free API.',
-        'Hybrid segment scoring combining audio energy spikes, hook heuristics, and optional Ollama/Gemini/Groq scoring.',
-        '9:16 vertical reframing with OpenCV face-tracking and styled ASS/SRT/VTT caption export.',
-      ],
-      architecture: [
-        'React + Vite + TypeScript frontend communicating with a Python backend.',
-        'Local media toolchain: yt-dlp, whisper-cli.exe, deep-translator, OpenCV, and FFmpeg.',
-        'SQLite project library preserving checkpoints so long runs can resume safely.',
-      ],
-      challenges: [
-        'Synchronizing word-level timestamps cleanly into readable safe-zone ASS subtitle presets for 1080x1920 vertical exports.',
-        'Handling bilingual Hinglish/Gujarati transcripts while keeping translation optional.',
-      ],
-    },
-  },
-  {
     id: 'PRJ-05',
     slug: 'internx',
     name: 'InternX',
@@ -250,6 +268,7 @@ export const PROJECTS = [
     context: 'Academic Project · BCA Coursework',
     bentoSpan: 'lg:col-span-6',
     featured: false,
+    mainFeatured: false,
     hasRealScreenshots: false,
     visualKey: 'internx',
     thumbnailAlt: 'Entity relationship and role flow schematic for InternX PHP and MySQL portal',
@@ -260,7 +279,8 @@ export const PROJECTS = [
       {
         visualKey: 'internx',
         label: '01 / Three-Role Portal & Relational Schema',
-        caption: 'System view illustrating Student applications, Company listings, and Admin moderation flows.',
+        caption:
+          'System view illustrating Student applications, Company listings, and Admin moderation flows.',
       },
     ],
     caseStudy: {
@@ -289,14 +309,15 @@ export const PROJECTS = [
     name: 'Sineva AI',
     subtitle: 'SaaS Interface & Workflow Contributions',
     oneLiner:
-      'Commercial SaaS interface and workflow engineering contributions completed during internship (public details pending sign-off).',
+      '2026 commercial SaaS internship contributing to frontend interface components and workflow integrations (proprietary details confidential).',
     categories: ['Web Apps', 'Automation'],
     status: 'Private',
     year: '2026',
     role: 'Intern Contributor',
-    context: 'Commercial Internship (2026) · Permission-based visibility',
+    context: 'Commercial Internship (2026) · Confidentiality-protected',
     bentoSpan: 'lg:col-span-6',
     featured: false,
+    mainFeatured: false,
     hasRealScreenshots: false,
     visualKey: 'sineva',
     thumbnailAlt: 'Minimal permission-safe architecture card for Sineva AI SaaS internship work',
@@ -306,24 +327,25 @@ export const PROJECTS = [
     screens: [
       {
         visualKey: 'sineva',
-        label: '01 / Permission-Safe Overview',
-        caption: 'Visual placeholder respecting confidentiality until public screenshots and dates are formally cleared.',
+        label: '01 / Confidentiality-Protected Summary',
+        caption:
+          'Visual placeholder respecting proprietary code boundaries.',
       },
     ],
     caseStudy: {
       problem:
-        'NDA and commercial confidentiality restrict publishing proprietary client screenshots, metrics, or internal workflow definitions without explicit written approval.',
+        'NDA and commercial confidentiality restrict publishing proprietary client screenshots, internal metrics, or source code.',
       roleSummary:
-        'Contributed to SaaS frontend interface components and practical workflow logic during internship. Exact employment dates and approved feature descriptions will be updated once confirmed.',
+        'Completed 2026 internship contributing to SaaS frontend interface components and automated workflow tasks in a team codebase.',
       whatWorks: [
-        'Permission-safe summary confirming real-world SaaS team experience without exposing confidential assets.',
-        'Structured placeholder ready to accept verified dates, screenshots, and approved architectural notes.',
+        'Frontend UI updates and workflow integration support delivered within team review cycles.',
+        'Permission-safe portfolio entry respecting proprietary product boundaries.',
       ],
       architecture: [
-        'Details withheld pending formal clearance from Sineva AI.',
+        'Commercial SaaS frontend and workflow integration stack (proprietary architecture details omitted).',
       ],
       challenges: [
-        'Balancing portfolio transparency with strict respect for proprietary product boundaries.',
+        'Collaborating cleanly within an active production codebase while maintaining strict confidentiality.',
       ],
     },
   },

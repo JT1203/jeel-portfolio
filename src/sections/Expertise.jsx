@@ -52,7 +52,7 @@ export function Expertise() {
                   >
                     {panel.index} / {panel.title}
                   </span>
-                  <span className="font-mono-tech text-[11px] text-[#6C7582]">
+                  <span className="font-mono-tech text-[11px] text-[#8F98A3]">
                     {panel.evidenceSlugs.length} Evidence Links
                   </span>
                 </div>
@@ -76,7 +76,7 @@ export function Expertise() {
 
               {/* Project Evidence Links */}
               <div className="mt-8 border-t border-[#F5F6F0]/10 pt-4">
-                <div className="font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#6C7582]">
+                <div className="font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#8F98A3]">
                   Project Evidence
                 </div>
                 <ul className="mt-2.5 space-y-1.5">

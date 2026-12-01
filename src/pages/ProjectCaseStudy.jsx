@@ -56,7 +56,7 @@ export function ProjectCaseStudy() {
               <span className={`h-1.5 w-1.5 rounded-full ${statusStyle.dotClass}`} aria-hidden="true" />
               {statusStyle.label}
             </span>
-            <span className="font-mono-tech text-xs text-[#6C7582]">{project.id}</span>
+            <span className="font-mono-tech text-xs text-[#8F98A3]">{project.id}</span>
           </div>
         </div>
 
@@ -80,19 +80,19 @@ export function ProjectCaseStudy() {
           {/* Meta Grid */}
           <div className="mt-8 grid grid-cols-1 gap-4 border border-[#F5F6F0]/12 bg-[#10141C] p-5 sm:grid-cols-4">
             <div>
-              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                 Role
               </div>
               <div className="mt-1 text-sm font-medium text-[#F5F6F0]">{project.role}</div>
             </div>
             <div>
-              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                 Context
               </div>
               <div className="mt-1 text-sm font-medium text-[#F5F6F0]">{project.context}</div>
             </div>
             <div>
-              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                 Year / Status
               </div>
               <div className="mt-1 text-sm font-medium text-[#F5F6F0]">
@@ -100,7 +100,7 @@ export function ProjectCaseStudy() {
               </div>
             </div>
             <div>
-              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+              <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                 Links
               </div>
               <div className="mt-1 flex flex-wrap items-center gap-3">
@@ -249,7 +249,7 @@ export function ProjectCaseStudy() {
           <aside className="col-span-12 lg:col-span-4">
             <div className="sticky top-24 space-y-6 border border-[#F5F6F0]/12 bg-[#10141C] p-6 corner-chamfer">
               <div>
-                <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#6C7582]">
+                <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
                   Technologies Used
                 </div>
                 <div className="mt-3 flex flex-wrap gap-1.5">
@@ -260,7 +260,7 @@ export function ProjectCaseStudy() {
               </div>
 
               <div className="border-t border-[#F5F6F0]/10 pt-5">
-                <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#6C7582]">
+                <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
                   Categories
                 </div>
                 <div className="mt-2.5 flex flex-wrap gap-1.5">

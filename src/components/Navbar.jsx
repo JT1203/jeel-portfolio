@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { ArrowDownToLine, Menu, X } from 'lucide-react';
+import { ArrowDownToLine, Command, Menu, X } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 
 const NAV_ITEMS = [
@@ -10,7 +10,7 @@ const NAV_ITEMS = [
   { id: 'contact', label: 'Contact' },
 ];
 
-export function Navbar() {
+export function Navbar({ onOpenCommand }) {
   const location = useLocation();
   const navigate = useNavigate();
   const isHome = location.pathname === '/';
@@ -99,7 +99,7 @@ export function Navbar() {
           aria-label="Jeel Talsaniya — Home"
         >
           <span>{PROFILE.monogram}</span>
-          <span className="hidden font-mono-tech text-[11px] font-normal uppercase tracking-[0.16em] text-[#9CA4AD] transition-colors group-hover:text-[#C4F56D] sm:inline">
+          <span className="font-mono-tech text-[11px] font-normal uppercase tracking-[0.14em] text-[#9CA4AD] transition-colors group-hover:text-[#C4F56D]">
             Jeel Talsaniya
           </span>
         </Link>
@@ -131,7 +131,19 @@ export function Navbar() {
           })}
         </nav>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
+          {onOpenCommand && (
+            <button
+              type="button"
+              onClick={onOpenCommand}
+              aria-label="Open quick navigation (Ctrl+K)"
+              className="hidden items-center gap-1.5 border border-[#F5F6F0]/15 bg-[#10141C] px-2.5 py-2 font-mono-tech text-[11px] text-[#9CA4AD] transition-colors hover:border-[#C4F56D] hover:text-[#F5F6F0] sm:inline-flex"
+            >
+              <Command className="h-3 w-3" aria-hidden="true" />
+              <span>K</span>
+            </button>
+          )}
+
           <a
             href={PROFILE.resume.url}
             download={PROFILE.resume.fileName}

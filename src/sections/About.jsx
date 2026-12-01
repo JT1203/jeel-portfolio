@@ -26,18 +26,18 @@ export function About() {
                     JT<span className="text-[#C4F56D]">.</span>
                   </div>
                   <p className="mt-2 font-mono-tech text-xs uppercase tracking-[0.14em] text-[#9CA4AD]">
-                    Builder · Full-Stack &amp; AI Systems
+                    Jeel Talsaniya · BCA (2024–2027)
                   </p>
                 </div>
-                <div className="text-right font-mono-tech text-[11px] leading-relaxed text-[#6C7582]">
-                  <div>22.3039° N</div>
-                  <div>70.8022° E</div>
+                <div className="text-right font-mono-tech text-[11px] leading-relaxed text-[#8F98A3]">
+                  <div>Rajkot · GJ</div>
+                  <div>Open: Ahmedabad</div>
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-3 border-t border-[#F5F6F0]/10 pt-5">
                 <div>
-                  <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+                  <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                     Primary Focus
                   </div>
                   <div className="mt-1 text-sm font-medium text-[#F5F6F0]">
@@ -45,11 +45,11 @@ export function About() {
                   </div>
                 </div>
                 <div>
-                  <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#6C7582]">
+                  <div className="font-mono-tech text-[10px] uppercase tracking-[0.12em] text-[#8F98A3]">
                     Target Roles
                   </div>
                   <div className="mt-1 text-sm font-medium text-[#F5F6F0]">
-                    Dev · Automation · Data
+                    SDE · Data · AI Auto
                   </div>
                 </div>
               </div>
@@ -59,7 +59,7 @@ export function About() {
           {/* Right Narrative & Profile Links */}
           <div className="col-span-12 lg:col-span-7">
             <h2 className="font-display text-3xl font-bold tracking-tight text-[#F5F6F0] sm:text-4xl">
-              Software built for real operational problems—not just screenshots.
+              Practical web products, automation workflows &amp; structured data systems.
             </h2>
 
             <div className="mt-6 space-y-4 text-base leading-relaxed text-[#9CA4AD]">
@@ -97,7 +97,7 @@ export function About() {
                     <span
                       key={social.id}
                       title="Profile URL pending launch update in src/data/profile.js"
-                      className="inline-flex items-center gap-2 border border-dashed border-[#F5F6F0]/18 bg-[#10141C]/60 px-4 py-3 font-mono-tech text-xs uppercase tracking-[0.1em] text-[#6C7582]"
+                      className="inline-flex items-center gap-2 border border-dashed border-[#F5F6F0]/18 bg-[#10141C]/60 px-4 py-3 font-mono-tech text-xs uppercase tracking-[0.1em] text-[#8F98A3]"
                     >
                       <span>{social.label}</span>
                       <span className="text-[10px]">({social.status})</span>

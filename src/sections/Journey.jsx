@@ -44,7 +44,7 @@ export function Journey() {
                       <h3 className="font-display text-xl font-bold text-[#F5F6F0]">
                         {item.org}
                       </h3>
-                      <span className="font-mono-tech text-[11px] text-[#6C7582]">
+                      <span className="font-mono-tech text-[11px] text-[#8F98A3]">
                         {item.status}
                       </span>
                     </div>
@@ -65,7 +65,7 @@ export function Journey() {
                 <span className="font-mono-tech text-xs uppercase tracking-[0.14em] text-[#777CFF]">
                   Currently Exploring
                 </span>
-                <span className="font-mono-tech text-[11px] text-[#6C7582]">
+                <span className="font-mono-tech text-[11px] text-[#8F98A3]">
                   Rajkot · 2026
                 </span>
               </div>

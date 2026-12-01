@@ -44,7 +44,7 @@ export function ProjectCard({ project, index }) {
                 {statusStyle.label}
               </span>
 
-              <span className="font-mono-tech text-[11px] text-[#6C7582]">
+              <span className="font-mono-tech text-[11px] text-[#8F98A3]">
                 {project.year}
               </span>
             </div>

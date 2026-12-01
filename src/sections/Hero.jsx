@@ -45,7 +45,16 @@ export function Hero() {
         {/* Main 12-Col Asymmetric Split */}
         <div className="mt-10 grid grid-cols-12 items-start gap-8 lg:mt-14 lg:gap-10">
           <div className="col-span-12 lg:col-span-7">
-            <h1 className="font-display text-[clamp(2.65rem,7vw,5.6rem)] font-bold uppercase leading-[0.94] tracking-[-0.035em] text-[#F5F6F0]">
+            <motion.div
+              initial={{ opacity: 0, y: 8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+              className="mb-3 font-display text-base font-bold uppercase tracking-[0.14em] text-[#C4F56D] sm:text-lg"
+            >
+              {PROFILE.name}
+            </motion.div>
+
+            <h1 className="font-display text-[clamp(2.4rem,6.3vw,4.9rem)] font-bold uppercase leading-[0.95] tracking-[-0.035em] text-[#F5F6F0]">
               {PROFILE.heroLines.map((line, index) => (
                 <span key={line} className="block overflow-hidden">
                   <motion.span
@@ -124,13 +133,13 @@ export function Hero() {
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 0.45, delay: 0.48 }}
-              className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#F5F6F0]/10 pt-5 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#6C7582]"
+              className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-[#F5F6F0]/10 pt-5 font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]"
             >
-              <span className="text-[#F5F6F0]/80">Full-Stack Development</span>
+              <span className="text-[#F5F6F0]/85">React · Next.js · Node.js</span>
               <span aria-hidden="true">·</span>
-              <span className="text-[#777CFF]">AI Automation</span>
+              <span className="text-[#AEB2FF]">n8n · Make.com · Python</span>
               <span aria-hidden="true">·</span>
-              <span className="text-[#F5F6F0]/80">Data Analytics</span>
+              <span className="text-[#F5F6F0]/85">SQL · Power BI</span>
             </motion.div>
           </div>
 

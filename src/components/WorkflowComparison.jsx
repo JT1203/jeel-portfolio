@@ -275,7 +275,7 @@ export function WorkflowComparison() {
                     <div className="flex items-center justify-between gap-2">
                       <span
                         className={`font-mono-tech text-[11px] uppercase tracking-[0.12em] ${
-                          isAutomated ? 'text-[#C4F56D]' : 'text-[#6C7582]'
+                          isAutomated ? 'text-[#C4F56D]' : 'text-[#8F98A3]'
                         }`}
                       >
                         Step 0{index + 1}
@@ -296,7 +296,7 @@ export function WorkflowComparison() {
                   </div>
 
                   {index < activeFlow.steps.length - 1 && (
-                    <div className="mt-4 hidden items-center justify-end text-[#6C7582] md:flex">
+                    <div className="mt-4 hidden items-center justify-end text-[#8F98A3] md:flex">
                       <ArrowRight
                         className={`h-3.5 w-3.5 ${isAutomated ? 'text-[#C4F56D]/70' : ''}`}
                         aria-hidden="true"

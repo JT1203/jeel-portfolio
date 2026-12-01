@@ -60,7 +60,7 @@ export function Work() {
               Featured Projects
             </h2>
             <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#9CA4AD] sm:text-base">
-              Highlighting core flagship work on the main page. Filter by discipline or expand to inspect all prototypes and academic builds.
+              Highlighting 4 core builds across live client delivery, SSE automation, local Python AI, and role-based operations. Filter by discipline or expand all {PROJECTS.length} entries.
             </p>
           </div>
 
@@ -92,7 +92,7 @@ export function Work() {
                   <span>{category}</span>
                   <span
                     className={`text-[10px] ${
-                      isSelected ? 'text-[#090B0F]/80' : 'text-[#6C7582]'
+                      isSelected ? 'text-[#090B0F]/80' : 'text-[#8F98A3]'
                     }`}
                   >
                     {count}
