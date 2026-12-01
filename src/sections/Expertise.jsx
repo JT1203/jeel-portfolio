@@ -5,6 +5,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 import { getProjectBySlug } from '../data/projects';
 import { Tag } from '../components/Tag';
+import { WorkflowComparison } from '../components/WorkflowComparison';
 
 export function Expertise() {
   const [activeStackTab, setActiveStackTab] = useState('all');
@@ -195,6 +196,9 @@ export function Expertise() {
             ))}
           </div>
         </div>
+
+        {/* Interactive Manual vs. Automated Workflow Comparison */}
+        <WorkflowComparison />
       </div>
     </section>
   );
