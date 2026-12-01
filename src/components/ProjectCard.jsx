@@ -6,9 +6,9 @@ import { STATUS_STYLES } from '../data/projects';
 import { ProjectVisual } from './ProjectVisual';
 import { Tag } from './Tag';
 
-export function ProjectCard({ project, index }) {
+export function ProjectCard({ project }) {
   const statusStyle = STATUS_STYLES[project.status] || STATUS_STYLES.Prototype;
-  const isFeaturedLarge = project.bentoSpan?.includes('col-span-7') && index === 0;
+  const isHorizontal = Boolean(project.isHorizontalHero);
 
   return (
     <motion.article
@@ -21,20 +21,26 @@ export function ProjectCard({ project, index }) {
     >
       <Link
         to={`/work/${project.slug}`}
-        className="group flex h-full flex-col justify-between border border-[#F5F6F0]/12 bg-[#10141C] transition-colors duration-300 hover:border-[#C4F56D]/55 focus-visible:border-[#C4F56D]"
+        className={`group relative flex h-full flex-col border border-[#F5F6F0]/12 surface-milled transition-colors duration-300 hover:border-[#C4F56D]/55 focus-visible:border-[#C4F56D] ${
+          isHorizontal ? 'lg:grid lg:grid-cols-12' : 'justify-between'
+        }`}
       >
         {/* Media / Schematic Frame */}
         <ProjectVisual
           project={project}
           className={
-            isFeaturedLarge
-              ? 'aspect-[16/10] w-full border-b border-[#F5F6F0]/10'
-              : 'aspect-[16/10] w-full border-b border-[#F5F6F0]/10 lg:aspect-[16/9]'
+            isHorizontal
+              ? 'aspect-[16/10] w-full border-b border-[#F5F6F0]/10 lg:col-span-7 lg:aspect-auto lg:min-h-[340px] lg:border-b-0 lg:border-r'
+              : 'aspect-[16/10] w-full border-b border-[#F5F6F0]/10'
           }
         />
 
         {/* Editorial Body */}
-        <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
+        <div
+          className={`flex flex-1 flex-col justify-between p-5 sm:p-6 ${
+            isHorizontal ? 'lg:col-span-5 lg:p-8' : ''
+          }`}
+        >
           <div>
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span
@@ -45,14 +51,25 @@ export function ProjectCard({ project, index }) {
               </span>
 
               <span className="font-mono-tech text-[11px] text-[#8F98A3]">
-                {project.year}
+                {project.id} · {project.year}
               </span>
             </div>
 
             <div className="mt-4 flex items-start justify-between gap-4">
-              <h3 className="font-display text-xl font-bold tracking-tight text-[#F5F6F0] transition-colors group-hover:text-[#C4F56D] sm:text-2xl">
-                {project.name}
-              </h3>
+              <div>
+                {isHorizontal && (
+                  <div className="mb-1.5 font-mono-tech text-[10px] uppercase tracking-[0.14em] text-[#C4F56D]">
+                    Flagship Live Client Build
+                  </div>
+                )}
+                <h3
+                  className={`font-display font-bold tracking-tight text-[#F5F6F0] transition-colors group-hover:text-[#C4F56D] ${
+                    isHorizontal ? 'text-2xl sm:text-3xl' : 'text-xl sm:text-2xl'
+                  }`}
+                >
+                  {project.name}
+                </h3>
+              </div>
               <span
                 aria-hidden="true"
                 className="inline-flex h-8 w-8 shrink-0 items-center justify-center border border-[#F5F6F0]/14 text-[#9CA4AD] transition-all duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:border-[#C4F56D] group-hover:bg-[#C4F56D] group-hover:text-[#090B0F]"
@@ -61,12 +78,23 @@ export function ProjectCard({ project, index }) {
               </span>
             </div>
 
-            <p className="mt-2.5 text-sm leading-relaxed text-[#9CA4AD]">
+            <p className="mt-3 text-sm leading-relaxed text-[#9CA4AD]">
               {project.oneLiner}
             </p>
+
+            {isHorizontal && project.caseStudy?.whatWorks && (
+              <ul className="mt-4 hidden space-y-2 border-t border-[#F5F6F0]/10 pt-4 lg:block">
+                {project.caseStudy.whatWorks.slice(0, 2).map((bullet) => (
+                  <li key={bullet} className="flex items-start gap-2.5 text-xs leading-relaxed text-[#9CA4AD]">
+                    <span className="mt-1.5 h-1 w-1 shrink-0 bg-[#C4F56D]" aria-hidden="true" />
+                    <span>{bullet}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
 
-          <div className="mt-5 flex flex-wrap gap-1.5 border-t border-[#F5F6F0]/10 pt-4">
+          <div className="mt-5 flex flex-wrap items-center gap-1.5 border-t border-[#F5F6F0]/10 pt-4">
             {project.tech.map((item) => (
               <Tag key={item}>{item}</Tag>
             ))}

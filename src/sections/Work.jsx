@@ -8,16 +8,18 @@ function getDynamicBentoSpan(index, total) {
   if (total === 1) return 'lg:col-span-12';
   if (total === 2) return index === 0 ? 'lg:col-span-7' : 'lg:col-span-5';
   if (total === 3) {
-    if (index === 0) return 'lg:col-span-12';
-    return 'lg:col-span-6';
+    return index === 0 ? 'lg:col-span-12' : 'lg:col-span-6';
+  }
+  if (total === 4) {
+    return index === 0 ? 'lg:col-span-12' : 'lg:col-span-4';
   }
   const pattern = [
+    'lg:col-span-12',
     'lg:col-span-7',
     'lg:col-span-5',
-    'lg:col-span-5',
-    'lg:col-span-7',
-    'lg:col-span-6',
-    'lg:col-span-6',
+    'lg:col-span-4',
+    'lg:col-span-4',
+    'lg:col-span-4',
   ];
   return pattern[index % pattern.length];
 }
@@ -42,6 +44,8 @@ export function Work() {
     return list.map((project, index) => ({
       ...project,
       bentoSpan: getDynamicBentoSpan(index, list.length),
+      isHorizontalHero:
+        getDynamicBentoSpan(index, list.length) === 'lg:col-span-12',
     }));
   }, [activeCategory, showAll]);
 
@@ -86,7 +90,7 @@ export function Work() {
                   className={`inline-flex items-center gap-2 border px-3.5 py-2 font-mono-tech text-xs uppercase tracking-[0.1em] transition-colors ${
                     isSelected
                       ? 'border-[#C4F56D] bg-[#C4F56D] font-semibold text-[#090B0F]'
-                      : 'border-[#F5F6F0]/14 bg-[#10141C] text-[#9CA4AD] hover:border-[#F5F6F0]/35 hover:text-[#F5F6F0]'
+                      : 'border-[#F5F6F0]/14 bg-[#0E121A] text-[#9CA4AD] hover:border-[#F5F6F0]/35 hover:text-[#F5F6F0]'
                   }`}
                 >
                   <span>{category}</span>
@@ -112,9 +116,9 @@ export function Work() {
           </AnimatePresence>
         </div>
 
-        {/* Expand / Collapse Bar for Non-Flagship Builds */}
+        {/* Expand / Collapse Bar */}
         {activeCategory === 'All' && remainingCount > 0 && (
-          <div className="mt-8 flex flex-col items-start justify-between gap-4 border border-[#F5F6F0]/12 bg-[#10141C] px-5 py-4 sm:flex-row sm:items-center">
+          <div className="mt-8 flex flex-col items-start justify-between gap-4 border border-[#F5F6F0]/12 px-5 py-4 surface-milled sm:flex-row sm:items-center">
             <div className="font-mono-tech text-xs text-[#9CA4AD]">
               {showAll ? (
                 <>
@@ -122,8 +126,8 @@ export function Work() {
                 </>
               ) : (
                 <>
-                  Showing <span className="text-[#C4F56D]">{mainProjectsCount} main projects</span> ·{' '}
-                  {remainingCount} additional prototypes, academic &amp; private builds available
+                  Showing <span className="text-[#C4F56D]">{mainProjectsCount} flagship projects</span> ·{' '}
+                  {remainingCount} additional academic &amp; NDA entries available
                 </>
               )}
             </div>
@@ -135,7 +139,7 @@ export function Work() {
             >
               {showAll ? (
                 <>
-                  <span>Show Main Projects Only</span>
+                  <span>Show Flagship Only</span>
                   <ChevronUp className="h-3.5 w-3.5" aria-hidden="true" />
                 </>
               ) : (

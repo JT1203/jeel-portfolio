@@ -3,8 +3,8 @@
 @layer base {
   :root {
     --bg-canvas: #090b0f;
-    --bg-surface: #10141c;
-    --bg-surface-elevated: #151a24;
+    --bg-surface: #0e121a;
+    --bg-surface-elevated: #141a24;
     --text-primary: #f5f6f0;
     --text-secondary: #9ca4ad;
     --text-muted: #8f98a3;
@@ -44,12 +44,18 @@
   }
 }
 
-/* Subtle architectural grid texture for hero and editorial dividers */
+/* Subtle architectural grid texture for hero and finale bookends */
 .bg-editorial-grid {
   background-image:
     linear-gradient(to right, rgba(245, 246, 240, 0.04) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(245, 246, 240, 0.04) 1px, transparent 1px);
   background-size: 56px 56px;
+}
+
+/* Crisp top-edge inner sheen for physically milled dark editorial panels */
+.surface-milled {
+  background-color: #0e121a;
+  box-shadow: inset 0 1px 0 rgba(245, 246, 240, 0.06);
 }
 
 /* Distinctive clipped corner editorial frame */

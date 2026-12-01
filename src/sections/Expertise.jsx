@@ -41,8 +41,14 @@ export function Expertise() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
-              className="flex flex-col justify-between border border-[#F5F6F0]/12 bg-[#10141C] p-6 sm:p-7 corner-chamfer"
+              className="relative flex flex-col justify-between border border-[#F5F6F0]/12 p-6 surface-milled transition-colors duration-300 hover:border-[#C4F56D]/40 sm:p-7 corner-chamfer"
             >
+              <span
+                aria-hidden="true"
+                className={`pointer-events-none absolute left-0 top-0 h-2.5 w-2.5 border-l-2 border-t-2 ${
+                  panel.index === '02' ? 'border-[#777CFF]' : 'border-[#C4F56D]'
+                }`}
+              />
               <div>
                 <div className="flex items-center justify-between border-b border-[#F5F6F0]/10 pb-4">
                   <span

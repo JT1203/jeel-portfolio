@@ -41,7 +41,7 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="pt-16 sm:pt-24">
+    <section id="contact" className="bg-editorial-grid pt-16 sm:pt-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-10">
         <div className="font-mono-tech text-xs uppercase tracking-[0.16em] text-[#C4F56D]">
           05 / Finale &amp; Contact
@@ -59,7 +59,7 @@ export function Contact() {
             </p>
 
             {/* Email Block */}
-            <div className="mt-7 border border-[#F5F6F0]/12 bg-[#10141C] p-5 sm:p-6">
+            <div className="mt-7 border border-[#F5F6F0]/12 p-5 surface-milled sm:p-6">
               <div className="font-mono-tech text-[11px] uppercase tracking-[0.14em] text-[#8F98A3]">
                 Direct Email
               </div>

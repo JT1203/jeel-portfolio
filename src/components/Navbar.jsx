@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { motion, useScroll, useSpring } from 'motion/react';
 import { ArrowDownToLine, Command, Menu, X } from 'lucide-react';
 import { PROFILE } from '../data/profile';
 
@@ -16,6 +17,8 @@ export function Navbar({ onOpenCommand }) {
   const isHome = location.pathname === '/';
   const [activeSection, setActiveSection] = useState('');
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, { stiffness: 260, damping: 32, restDelta: 0.001 });
 
   useEffect(() => {
     if (!isHome) {
@@ -195,6 +198,13 @@ export function Navbar({ onOpenCommand }) {
           </div>
         </nav>
       )}
+
+      {/* Minimal Scroll Progress Rail */}
+      <motion.div
+        aria-hidden="true"
+        style={{ scaleX }}
+        className="h-[2px] w-full origin-left bg-[#C4F56D]/80"
+      />
     </header>
   );
 }
